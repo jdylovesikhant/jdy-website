@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>for my most beloved man, Khant    </title>
+<title>for my beloved man, Khant </title>
 <meta property="og:title" content="For my baby Khant">
 <meta property="og:description" content="may libro para sayo, i-open mo">
 <meta property="og:type" content="website">
@@ -17,11 +17,14 @@ body{background:#efe7ff;background-image:radial-gradient(#d8b4fe 1.2px,transpare
 .page.active{opacity:1;transform:rotateY(0);pointer-events:auto}
 .cover{background:linear-gradient(160deg,#b26bf0,#9333ea);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:3px dashed #e9d5ff}
 .cover small{letter-spacing:4px;font-size:11px;opacity:.9}
-.cover h1{font-family:'Caveat',cursive;font-size:58px;line-height:1.05;margin:14px 0}
-.cover p{font-size:13px;opacity:.92}
-.bow{width:92px;filter:drop-shadow(0 4px 6px rgba(76,29,149,.35))}
+.cover h1{font-family:'Caveat',cursive;font-size:52px;line-height:1.05;margin:10px 0}
+.cover p{font-size:13px;opacity:.92;margin-top:14px}
+.bow{width:76px;filter:drop-shadow(0 4px 6px rgba(76,29,149,.35))}
 .bow-small{width:58px;position:absolute;top:12px;right:14px;transform:rotate(10deg);z-index:6;filter:drop-shadow(0 3px 5px rgba(76,29,149,.3))}
 .bow-left{right:auto;left:16px;transform:rotate(-12deg)}
+.cover-photo{background:#fff;padding:8px 8px 30px;width:64%;transform:rotate(-3deg);box-shadow:0 14px 28px rgba(76,29,149,.35);position:relative;margin-top:6px}
+.cover-photo img{width:100%;height:195px;object-fit:cover;display:block}
+.cover-photo span{position:absolute;bottom:6px;left:0;right:0;font-family:'Caveat',cursive;font-size:20px;color:#7e57c2}
 .doodle{position:absolute;color:#c084fc;z-index:0;pointer-events:none}
 .d1{top:16px;left:22px;font-size:18px;transform:rotate(-12deg)}
 .d2{top:64px;right:18px;font-size:14px;color:#e9a8ff}
@@ -33,16 +36,18 @@ body{background:#efe7ff;background-image:radial-gradient(#d8b4fe 1.2px,transpare
 .corner{position:absolute;width:74px;height:22px;background:rgba(216,180,254,.65);z-index:5}
 .c-tl{top:10px;left:-18px;transform:rotate(-38deg)}
 .c-br{bottom:12px;right:-18px;transform:rotate(-38deg)}
-.photos{display:flex;justify-content:center;align-items:flex-start;margin:10px 0 24px;position:relative;z-index:2}
-.polaroid{background:#fff;padding:7px 7px 26px;box-shadow:0 10px 24px rgba(91,33,182,.2);position:relative;width:52%}
-.polaroid img{width:100%;height:160px;object-fit:cover;display:block}
-.polaroid span{position:absolute;bottom:5px;left:0;right:0;text-align:center;font-family:'Caveat',cursive;font-size:18px;color:#7e57c2}
-.tape{position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-3deg);width:64px;height:20px;background:rgba(196,181,253,.8);z-index:3}
-.left{transform:rotate(-4deg);z-index:2;margin-right:-18px}
-.right{transform:rotate(4deg);margin-top:22px;z-index:1}
-.swap .left{transform:rotate(4deg);margin-top:22px;z-index:1}
-.swap .right{transform:rotate(-4deg);margin-top:0;z-index:2}
-.letter{white-space:pre-wrap;line-height:1.85;font-size:14.5px;color:#4c1d95;position:relative;z-index:2}
+.gallery-title{font-family:'Caveat',cursive;font-size:38px;text-align:center;color:#7e22ce;margin:16px 0 4px;position:relative;z-index:2}
+.gallery-sub{text-align:center;font-size:12px;letter-spacing:2px;color:#c084fc;margin-bottom:18px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;position:relative;z-index:2;padding:4px 2px}
+.polaroid{background:#fff;padding:6px 6px 26px;box-shadow:0 10px 24px rgba(91,33,182,.2);position:relative}
+.polaroid img{width:100%;height:150px;object-fit:cover;display:block}
+.polaroid span{position:absolute;bottom:5px;left:0;right:0;text-align:center;font-family:'Caveat',cursive;font-size:17px;color:#7e57c2}
+.tape{position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-3deg);width:56px;height:18px;background:rgba(196,181,253,.8);z-index:3}
+.g1{transform:rotate(-3deg)}
+.g2{transform:rotate(3deg);margin-top:10px}
+.g3{transform:rotate(2deg)}
+.g4{transform:rotate(-3deg);margin-top:10px}
+.letter{white-space:pre-wrap;line-height:1.9;font-size:15px;color:#4c1d95;position:relative;z-index:2;margin-top:52px}
 .pageno{text-align:center;margin-top:24px;font-size:11px;letter-spacing:3px;color:#c084fc}
 .nav{display:flex;gap:14px;margin-top:22px}
 button{background:#a855f7;color:#fff;border:none;border-radius:999px;padding:12px 28px;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 8px 20px rgba(168,85,247,.35)}
@@ -55,18 +60,29 @@ button:disabled{background:#ddd6fe;box-shadow:none}
 <section class="page cover active">
 <svg class="bow" viewBox="0 0 120 80"><path d="M58 40 C30 8,4 14,10 36 C14 54,38 52,58 42" fill="#e9d5ff" stroke="#6b21a8" stroke-width="3" stroke-linecap="round"/><path d="M62 40 C90 8,116 14,110 36 C106 54,82 52,62 42" fill="#e9d5ff" stroke="#6b21a8" stroke-width="3" stroke-linecap="round"/><path d="M55 46 L42 74 L54 68 L60 76 L62 48" fill="#d8b4fe" stroke="#6b21a8" stroke-width="3" stroke-linejoin="round"/><path d="M65 46 L78 74 L66 68 L60 76 L58 48" fill="#d8b4fe" stroke="#6b21a8" stroke-width="3" stroke-linejoin="round"/><circle cx="60" cy="41" r="9" fill="#c084fc" stroke="#6b21a8" stroke-width="3"/></svg>
 <small>A LITTLE BOOK FOR</small>
-<h1>my baby<br>Khant</h1>
-<p>✦ ♡ ✦<br>i-tap mo yung next para ma open mo po baby</p>
+<h1>my husband</h1>
+<div class="cover-photo"><div class="tape"></div><img src="IMG_20261229_090228_338.jpg"><span>jdy &amp; khant ♡</span></div>
+<p>✦ ♡ ✦<br>i-tap mo po yung next para ma-buksan baby</p>
+</section>
+
+<section class="page">
+<div class="corner c-tl"></div><span class="doodle d1">✦</span><span class="doodle d2">♡</span><span class="doodle d3">♡</span><span class="doodle d4">✦</span>
+<svg class="bow-small" viewBox="0 0 120 80"><path d="M58 40 C30 8,4 14,10 36 C14 54,38 52,58 42" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M62 40 C90 8,116 14,110 36 C106 54,82 52,62 42" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M55 46 L42 74 L60 76 L62 48" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/><path d="M65 46 L78 74 L60 76 L58 48" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/><circle cx="60" cy="41" r="9" fill="#c084fc" stroke="#7e22ce" stroke-width="4"/></svg>
+<div class="sticker st1"> handsome my baby ♡</div>
+<div class="gallery-title">my baby</div>
+<div class="gallery-sub">✦ ♡ ✦</div>
+<div class="gallery">
+<div class="polaroid g1"><div class="tape"></div><img src="Messenger_creation_E63FE8D8-B587-4645-B4EB-7501967FC7CE.jpeg"><span>my baby ♡</span></div>
+<div class="polaroid g2"><div class="tape"></div><img src="Messenger_creation_8151B3D1-3D1C-4457-840D-0CBF25C79FB8.jpeg"><span>pogi ✦</span></div>
+<div class="polaroid g3"><div class="tape"></div><img src="Messenger_creation_4BF6FAC3-F0E3-422B-9943-3B75CFFF4338.jpeg"><span>cute mo ♡</span></div>
+<div class="polaroid g4"><div class="tape"></div><img src="Messenger_creation_82A336C2-99D5-4789-869F-51C6D7EFF663.jpeg"><span>rawr ♡</span></div>
+</div>
 </section>
 
 <section class="page">
 <div class="corner c-tl"></div><span class="doodle d1">✦</span><span class="doodle d2">♡</span><span class="doodle d3">♡</span><span class="doodle d4">✦</span>
 <svg class="bow-small" viewBox="0 0 120 80"><path d="M58 40 C30 8,4 14,10 36 C14 54,38 52,58 42" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M62 40 C90 8,116 14,110 36 C106 54,82 52,62 42" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M55 46 L42 74 L60 76 L62 48" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/><path d="M65 46 L78 74 L60 76 L58 48" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/><circle cx="60" cy="41" r="9" fill="#c084fc" stroke="#7e22ce" stroke-width="4"/></svg>
 <div class="sticker st1">for you ♡</div>
-<div class="photos">
-<div class="polaroid left"><div class="tape"></div><img src="IMG_20261225_092509_280.webp"><span>us ♡</span></div>
-<div class="polaroid right"><div class="tape"></div><img src="Messenger_creation_E63FE8D8-B587-4645-B4EB-7501967FC7CE.jpeg"><span>always you</span></div>
-</div>
 <div class="letter">hello my pretty handsome baby, happy-happy new year baby ko. hindi ko inexpect baby na umabot tayo sa ganito, parang dati hindi naman kita kausap, pero ngayon look umabot tayo sa ganito.
 
 I just want to say thank you baby, napaka swerte ko kase ikaw yung bf ko, I'm so lucky to have you kase ikaw pa lang yung lalakeng hindi nagsawa at umintindi sa ugali ko, salamat baby for your never ending patience, mahal na mahal kita.</div>
@@ -77,10 +93,6 @@ I just want to say thank you baby, napaka swerte ko kase ikaw yung bf ko, I'm so
 <div class="corner c-br"></div><span class="doodle d1">❀</span><span class="doodle d2">✿</span><span class="doodle d3">✿</span><span class="doodle d4">❀</span>
 <svg class="bow-small bow-left" viewBox="0 0 120 80"><path d="M58 40 C30 8,4 14,10 36 C14 54,38 52,58 42" fill="#f3e8ff" stroke="#7e22ce" stroke-width="4"/><path d="M62 40 C90 8,116 14,110 36 C106 54,82 52,62 42" fill="#f3e8ff" stroke="#7e22ce" stroke-width="4"/><path d="M55 46 L42 74 L60 76 L62 48" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M65 46 L78 74 L60 76 L58 48" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><circle cx="60" cy="41" r="9" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/></svg>
 <div class="sticker st2">still us ✿</div>
-<div class="photos swap">
-<div class="polaroid left"><div class="tape"></div><img src="IMG_20261225_092509_280.webp"><span>us ♡</span></div>
-<div class="polaroid right"><div class="tape"></div><img src="Messenger_creation_E63FE8D8-B587-4645-B4EB-7501967FC7CE.jpeg"><span>always you</span></div>
-</div>
 <div class="letter">I know baby na hindi puro saya yung naranasan natin sa 2026, may mga pagsubok tayong dinaanan na hindi naging madali para satin at para sa rs natin. ilang beses tayong sinukang paghiwalayin ng tadhana, nag-iba ka ng landas, pero ganon pa man, nahanap mo yung daan pabalik sakin, and I'm so happy kase alam mo kung kanino ka pa rin uuwi kahit pa minsan ako yung nagiging dahilan kung bakit ka nasasaktan at nahihirapan.
 
 sorry baby masyado akong naging burden sayo, sorry kung ako yung nagiging dahilan sa bawat pagpatak ng luha mo, sorry din po baby if unti-unti nauubos ka ng dahil sakin, and sorry po sa lahat-lahat.</div>
@@ -91,10 +103,6 @@ sorry baby masyado akong naging burden sayo, sorry kung ako yung nagiging dahila
 <div class="corner c-tl"></div><span class="doodle d1">☾</span><span class="doodle d2">✦</span><span class="doodle d3">✦</span><span class="doodle d4">☾</span>
 <svg class="bow-small" viewBox="0 0 120 80"><path d="M58 40 C30 8,4 14,10 36 C14 54,38 52,58 42" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M62 40 C90 8,116 14,110 36 C106 54,82 52,62 42" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M55 46 L42 74 L60 76 L62 48" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/><path d="M65 46 L78 74 L60 76 L58 48" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/><circle cx="60" cy="41" r="9" fill="#c084fc" stroke="#7e22ce" stroke-width="4"/></svg>
 <div class="sticker st1">only you ☾</div>
-<div class="photos">
-<div class="polaroid left"><div class="tape"></div><img src="IMG_20261225_092509_280.webp"><span>us ♡</span></div>
-<div class="polaroid right"><div class="tape"></div><img src="Messenger_creation_E63FE8D8-B587-4645-B4EB-7501967FC7CE.jpeg"><span>always you</span></div>
-</div>
 <div class="letter">alam ko po baby na hindi po ako naging mabuting gf sayo nung 2026, marami akong pagkukulang sayo at hindi ko na nagagampanan yung responsibilidad ko sayo bilang gf mo, sorry if napabayaan kita and sorry po for making you feel not enough.
 
 gusto ko lang pong malaman mo na baby na wala kang ka-kompetensiyahan sakin, mahal na mahal kita at hindi ko po magagawa kung ano man po yung iniisip mo, I only belongs to you baby, and I hope you know that. hinding-hindi ko po magagawang sirain yung tiwala mo sakin.</div>
@@ -105,10 +113,6 @@ gusto ko lang pong malaman mo na baby na wala kang ka-kompetensiyahan sakin, mah
 <div class="corner c-br"></div><span class="doodle d1">♡</span><span class="doodle d2">✦</span><span class="doodle d3">✦</span><span class="doodle d4">♡</span>
 <svg class="bow-small bow-left" viewBox="0 0 120 80"><path d="M58 40 C30 8,4 14,10 36 C14 54,38 52,58 42" fill="#f3e8ff" stroke="#7e22ce" stroke-width="4"/><path d="M62 40 C90 8,116 14,110 36 C106 54,82 52,62 42" fill="#f3e8ff" stroke="#7e22ce" stroke-width="4"/><path d="M55 46 L42 74 L60 76 L62 48" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><path d="M65 46 L78 74 L60 76 L58 48" fill="#e9d5ff" stroke="#7e22ce" stroke-width="4"/><circle cx="60" cy="41" r="9" fill="#d8b4fe" stroke="#7e22ce" stroke-width="4"/></svg>
 <div class="sticker st2">2027 with you ♡</div>
-<div class="photos swap">
-<div class="polaroid left"><div class="tape"></div><img src="IMG_20261225_092509_280.webp"><span>us ♡</span></div>
-<div class="polaroid right"><div class="tape"></div><img src="Messenger_creation_E63FE8D8-B587-4645-B4EB-7501967FC7CE.jpeg"><span>always you</span></div>
-</div>
 <div class="letter">salamat baby dahil naging parte ka ng 2026 ko, you're the best plot twist I could ever ask for, salamat at kasama kitang sumalubong sa panibagong taon na 'to.
 
 ngayong 2027 na 'to baby, handa ko na pong talikuran lahat ng mga ganap sa 2026, sana maumpisahan natin tong taon na to ng maayos, malakas at mapag-pasensiya. 2027 is the new journey of our lives baby, sana mas maging better tayo this time, no more fights, no more lies and no more doubt. basta ang gusto ko ngayon, mas maging healthy rs natin.
